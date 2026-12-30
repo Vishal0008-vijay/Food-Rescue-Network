@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-  ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)
-  ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql)
-  ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?logo=sqlalchemy)
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.x-blue?logo=python">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql">
+  <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?logo=sqlalchemy">
 </p>
 
 ---
@@ -195,7 +195,7 @@ Developed as an academic software development project.
 
 ## License
 
-This project is intended for educational and development purposes. Licensing terms can be added when the project is ready for public distribution.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
